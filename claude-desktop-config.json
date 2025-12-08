@@ -1,0 +1,7 @@
+{
+    "shared-terminal": {
+      "command": "/Users/admin/Documents/GitHub_James/mcp-shared-terminal/.venv/bin/python",
+      "args": ["-m", "mcp_shared_terminal"],
+      "cwd": "/Users/admin/Documents/GitHub_James/mcp-shared-terminal"
+    }
+}

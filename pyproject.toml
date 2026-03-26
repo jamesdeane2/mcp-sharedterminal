@@ -5,8 +5,10 @@ description = "Simple MCP server for shared terminal sessions using GNU Screen"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "mcp>=1.0.0",
+    "mcp>=1.23.0",
     "pexpect>=4.9.0",
+    "starlette>=0.49.1",
+    "python-multipart>=0.0.22",
 ]
 
 [build-system]

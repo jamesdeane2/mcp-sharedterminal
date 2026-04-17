@@ -1,7 +1,7 @@
 {
     "shared-terminal": {
-      "command": "/path/to/mcp-shared-terminal/.venv/bin/python",
+      "command": "/path/to/mcp-sharedterminal/.venv/bin/python",
       "args": ["-m", "mcp_shared_terminal"],
-      "cwd": "/path/to/mcp-shared-terminal"
+      "cwd": "/path/to/mcp-sharedterminal"
     }
 }
